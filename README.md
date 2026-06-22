@@ -30,4 +30,5 @@ Projeyi kendi yerel ortamınızda (bilgisayarınızda) çalıştırmak için aş
 1. Repoyu bilgisayarınıza klonlayın:
    ```bash
    git clone [https://github.com/Fetisanac/todo-app.git](https://github.com/Fetisanac/todo-app.git)
-   <img width="452" height="415" alt="Ekran görüntüsü 2026-06-22 124655" src="https://github.com/user-attachments/assets/15ddac3c-0575-42f9-8600-4816d61fcb75" />
+
+<img width="452" height="415" alt="Ekran görüntüsü 2026-06-22 124655" src="https://github.com/user-attachments/assets/3f619c7a-8ead-4d14-8a05-edb421e9d261" />
